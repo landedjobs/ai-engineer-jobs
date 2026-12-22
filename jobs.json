@@ -1,5 +1,55 @@
 [
   {
+    "dedupeKey": "job:36b6da1f-eb81-46cd-83c1-1b635cc42dd9",
+    "companyId": "company_a8ba89e0fdb5a6e1ac1ee6ccce7cb058",
+    "company": "CrowdStrike",
+    "companyDomain": "crowdstrike.com",
+    "role": "Sr. Data Scientist II, Applied AI/ML (Remote)",
+    "applyUrl": "https://www.landed.jobs/jobs/36b6da1f-eb81-46cd-83c1-1b635cc42dd9?utm_source=github&utm_medium=referral&utm_campaign=github-ai-engineer-jobs&utm_content=job%3A36b6da1f-eb81-46cd-83c1-1b635cc42dd9",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "ai_machine_learning",
+    "level": "senior",
+    "skills": [
+      "LLM"
+    ],
+    "posted": "2026-12-21T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Cloud Infra 50",
+      "$194B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:e3e2a1b7-8f93-4647-8a36-07f7c73598f4",
+    "companyId": "company_a8ba89e0fdb5a6e1ac1ee6ccce7cb058",
+    "company": "CrowdStrike",
+    "companyDomain": "crowdstrike.com",
+    "role": "Principal AI Engineer, AI Systems (Remote)",
+    "applyUrl": "https://www.landed.jobs/jobs/e3e2a1b7-8f93-4647-8a36-07f7c73598f4?utm_source=github&utm_medium=referral&utm_campaign=github-ai-engineer-jobs&utm_content=job%3Ae3e2a1b7-8f93-4647-8a36-07f7c73598f4",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "ai_machine_learning",
+    "level": "principal",
+    "skills": [
+      "agentic systems"
+    ],
+    "posted": "2026-12-21T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Cloud Infra 50",
+      "$194B valuation"
+    ]
+  },
+  {
     "dedupeKey": "job:4924c982-6573-4971-832d-c7f4be85396b",
     "companyId": "company_0d56b1ced52ad936ad51d238600a0670",
     "company": "Bedrock Robotics",
@@ -323,6 +373,66 @@
     ]
   },
   {
+    "dedupeKey": "job:78cfa93d-abfe-4908-b4ca-369a2831f43a",
+    "companyId": "company_f7681a4176c5efc97ba5c6e90eacf91d",
+    "company": "Micron",
+    "companyDomain": "micron.com",
+    "role": "Staff/Principal Engineer, Agentic Solutions",
+    "applyUrl": "https://www.landed.jobs/jobs/78cfa93d-abfe-4908-b4ca-369a2831f43a?utm_source=github&utm_medium=referral&utm_campaign=github-ai-engineer-jobs&utm_content=job%3A78cfa93d-abfe-4908-b4ca-369a2831f43a",
+    "location": "San Jose, CA · Boise, ID",
+    "locations": [
+      "San Jose, CA",
+      "Boise, ID"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "ai_machine_learning",
+    "level": "principal",
+    "skills": [
+      "AWS",
+      "Google Cloud",
+      "LLM",
+      "agent orchestration"
+    ],
+    "posted": "2026-12-18T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Power 50",
+      "$930B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:ac094ba6-a788-477b-bb88-f6ff0efe238e",
+    "companyId": "company_f7681a4176c5efc97ba5c6e90eacf91d",
+    "company": "Micron",
+    "companyDomain": "micron.com",
+    "role": "HR Applied AI Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/ac094ba6-a788-477b-bb88-f6ff0efe238e?utm_source=github&utm_medium=referral&utm_campaign=github-ai-engineer-jobs&utm_content=job%3Aac094ba6-a788-477b-bb88-f6ff0efe238e",
+    "location": "Boise, ID +2",
+    "locations": [
+      "Boise, ID",
+      "Manassas, VA",
+      "San Jose, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "ai_machine_learning",
+    "level": "",
+    "skills": [
+      "AI agents",
+      "Azure",
+      "Python",
+      "SQL",
+      "RAG"
+    ],
+    "posted": "2026-12-18T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Power 50",
+      "$930B valuation"
+    ]
+  },
+  {
     "dedupeKey": "job:d2fcc4fd-c8f2-4146-83a1-6ce75b52d52c",
     "companyId": "company_420fca1f6f86287bc1e902ad8f9c8773",
     "company": "TRM Labs",
@@ -520,6 +630,39 @@
     ]
   },
   {
+    "dedupeKey": "job:cc6b22b3-d3dc-4e6e-9c2d-8ce04d376242",
+    "companyId": "company_f7681a4176c5efc97ba5c6e90eacf91d",
+    "company": "Micron",
+    "companyDomain": "micron.com",
+    "role": "New College Grad - AI Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/cc6b22b3-d3dc-4e6e-9c2d-8ce04d376242?utm_source=github&utm_medium=referral&utm_campaign=github-ai-engineer-jobs&utm_content=job%3Acc6b22b3-d3dc-4e6e-9c2d-8ce04d376242",
+    "location": "Boise, ID",
+    "locations": [
+      "Boise, ID"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "ai_machine_learning",
+    "level": "entry",
+    "skills": [
+      "Computer Vision",
+      "LLM",
+      "AWS",
+      "CI/CD",
+      "PyTorch",
+      "TensorFlow",
+      "fine-tuning",
+      "RAG",
+      "vector databases"
+    ],
+    "posted": "2026-12-17T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Power 50",
+      "$930B valuation"
+    ]
+  },
+  {
     "dedupeKey": "job:49af3bab-0abb-4571-a50b-6d7dc74899c6",
     "companyId": "company_cdc2c0c2fd8c89c41b6c0e75b18adb0e",
     "company": "Twilio",
@@ -542,191 +685,6 @@
     "companyBadges": [
       "TrueUp Remote 200",
       "$29.9B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:6be07c20-b9ab-443b-9bbd-55d5dec0208f",
-    "companyId": "company_84dc88fce520b35dabff64f64af112cb",
-    "company": "Grafana Labs",
-    "companyDomain": "grafana.com",
-    "role": "Staff Machine Learning Engineer - AI Models, Grafana AI/ML | UK | Remote",
-    "applyUrl": "https://www.landed.jobs/jobs/6be07c20-b9ab-443b-9bbd-55d5dec0208f?utm_source=github&utm_medium=referral&utm_campaign=github-ai-engineer-jobs&utm_content=job%3A6be07c20-b9ab-443b-9bbd-55d5dec0208f",
-    "location": "🌐 Remote (UK, Australia, Canada +5)",
-    "locations": [
-      "UK",
-      "Australia",
-      "Canada",
-      "Germany",
-      "Ireland",
-      "Spain",
-      "Sweden",
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "ai_machine_learning",
-    "level": "staff",
-    "skills": [
-      "fine-tuning",
-      "prompting",
-      "Python",
-      "PyTorch",
-      "GPU training",
-      "vLLM"
-    ],
-    "posted": "2026-12-16T22:18:36.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Open Source 50",
-      "$6B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:f49b2446-8300-4844-b5ac-15f0bf7ee3ea",
-    "companyId": "company_84dc88fce520b35dabff64f64af112cb",
-    "company": "Grafana Labs",
-    "companyDomain": "grafana.com",
-    "role": "Staff Machine Learning Engineer - AI Models, Grafana AI/ML | Spain | Remote",
-    "applyUrl": "https://www.landed.jobs/jobs/f49b2446-8300-4844-b5ac-15f0bf7ee3ea?utm_source=github&utm_medium=referral&utm_campaign=github-ai-engineer-jobs&utm_content=job%3Af49b2446-8300-4844-b5ac-15f0bf7ee3ea",
-    "location": "🌐 Remote (Spain, Australia, Canada +5)",
-    "locations": [
-      "Spain",
-      "Australia",
-      "Canada",
-      "Germany",
-      "Ireland",
-      "Sweden",
-      "UK",
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "ai_machine_learning",
-    "level": "staff",
-    "skills": [
-      "fine-tuning",
-      "prompting",
-      "Python",
-      "PyTorch",
-      "GPU training",
-      "vLLM"
-    ],
-    "posted": "2026-12-16T22:18:34.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Open Source 50",
-      "$6B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:34574681-9743-4f27-944b-088c24bca8bd",
-    "companyId": "company_84dc88fce520b35dabff64f64af112cb",
-    "company": "Grafana Labs",
-    "companyDomain": "grafana.com",
-    "role": "Staff Machine Learning Engineer - AI Models, Grafana AI/ML | Ireland | Remote",
-    "applyUrl": "https://www.landed.jobs/jobs/34574681-9743-4f27-944b-088c24bca8bd?utm_source=github&utm_medium=referral&utm_campaign=github-ai-engineer-jobs&utm_content=job%3A34574681-9743-4f27-944b-088c24bca8bd",
-    "location": "🌐 Remote (Ireland, Australia, Canada +5)",
-    "locations": [
-      "Australia",
-      "Canada",
-      "Germany",
-      "Ireland",
-      "Spain",
-      "Sweden",
-      "UK",
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "ai_machine_learning",
-    "level": "staff",
-    "skills": [
-      "fine-tuning",
-      "prompting",
-      "Python",
-      "PyTorch",
-      "GPU training",
-      "vLLM"
-    ],
-    "posted": "2026-12-16T22:18:32.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Open Source 50",
-      "$6B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:7b290a54-0903-4e1c-aae6-bcf87eb66455",
-    "companyId": "company_84dc88fce520b35dabff64f64af112cb",
-    "company": "Grafana Labs",
-    "companyDomain": "grafana.com",
-    "role": "Staff Machine Learning Engineer - AI Models, Grafana AI/ML | Germany | Remote",
-    "applyUrl": "https://www.landed.jobs/jobs/7b290a54-0903-4e1c-aae6-bcf87eb66455?utm_source=github&utm_medium=referral&utm_campaign=github-ai-engineer-jobs&utm_content=job%3A7b290a54-0903-4e1c-aae6-bcf87eb66455",
-    "location": "🌐 Remote (Germany, Australia, Canada +5)",
-    "locations": [
-      "Germany",
-      "Australia",
-      "Canada",
-      "Ireland",
-      "Spain",
-      "Sweden",
-      "UK",
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "ai_machine_learning",
-    "level": "staff",
-    "skills": [
-      "fine-tuning",
-      "prompting",
-      "Python",
-      "PyTorch",
-      "GPU training",
-      "vLLM"
-    ],
-    "posted": "2026-12-16T22:18:30.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Open Source 50",
-      "$6B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:1f82b5f0-d3ed-413a-90ae-f8aa2323728f",
-    "companyId": "company_84dc88fce520b35dabff64f64af112cb",
-    "company": "Grafana Labs",
-    "companyDomain": "grafana.com",
-    "role": "Staff Machine Learning Engineer - AI Models, Grafana AI/ML | Sweden | Remote",
-    "applyUrl": "https://www.landed.jobs/jobs/1f82b5f0-d3ed-413a-90ae-f8aa2323728f?utm_source=github&utm_medium=referral&utm_campaign=github-ai-engineer-jobs&utm_content=job%3A1f82b5f0-d3ed-413a-90ae-f8aa2323728f",
-    "location": "🌐 Remote (Sweden, Australia, Canada +5)",
-    "locations": [
-      "Sweden",
-      "Australia",
-      "Canada",
-      "Germany",
-      "Ireland",
-      "Spain",
-      "UK",
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "ai_machine_learning",
-    "level": "staff",
-    "skills": [
-      "fine-tuning",
-      "prompting",
-      "Python",
-      "PyTorch",
-      "GPU training",
-      "vLLM"
-    ],
-    "posted": "2026-12-16T22:18:29.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Open Source 50",
-      "$6B valuation"
     ]
   },
   {
@@ -2350,6 +2308,34 @@
     ]
   },
   {
+    "dedupeKey": "job:bd65d37b-b3f5-4e36-9901-5d25d5530444",
+    "companyId": "company_a8ba89e0fdb5a6e1ac1ee6ccce7cb058",
+    "company": "CrowdStrike",
+    "companyDomain": "crowdstrike.com",
+    "role": "Sr. AI Agent Developer (Remote)",
+    "applyUrl": "https://www.landed.jobs/jobs/bd65d37b-b3f5-4e36-9901-5d25d5530444?utm_source=github&utm_medium=referral&utm_campaign=github-ai-engineer-jobs&utm_content=job%3Abd65d37b-b3f5-4e36-9901-5d25d5530444",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "ai_machine_learning",
+    "level": "senior",
+    "skills": [
+      "AI agents",
+      "LLM",
+      "Terraform",
+      "CI/CD"
+    ],
+    "posted": "2026-12-11T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Cloud Infra 50",
+      "$194B valuation"
+    ]
+  },
+  {
     "dedupeKey": "job:3a267e8b-683e-4c43-87bf-abe6e87d5eca",
     "companyId": "company_f690060d2199c2b83e6e3eb66be19326",
     "company": "Instacart",
@@ -2706,38 +2692,6 @@
     ]
   },
   {
-    "dedupeKey": "job:4fc60056-a2d0-47ae-a46b-e223f33818ce",
-    "companyId": "company_a8ba89e0fdb5a6e1ac1ee6ccce7cb058",
-    "company": "CrowdStrike",
-    "companyDomain": "crowdstrike.com",
-    "role": "Sr. Principal Engineer, Frontier Agentic AI (Remote)",
-    "applyUrl": "https://www.landed.jobs/jobs/4fc60056-a2d0-47ae-a46b-e223f33818ce?utm_source=github&utm_medium=referral&utm_campaign=github-ai-engineer-jobs&utm_content=job%3A4fc60056-a2d0-47ae-a46b-e223f33818ce",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "ai_machine_learning",
-    "level": "staff",
-    "skills": [
-      "autonomous or multi-agent systems",
-      "adversarial learning",
-      "reinforcement learning",
-      "model post-training",
-      "synthetic data",
-      "architecting and building end-to-end AI systems",
-      "building AI systems for high-volume, latency-sensitive cybersecurity environments",
-      "architecting and building extensible AI or agentic platforms"
-    ],
-    "posted": "2026-12-10T00:00:00.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Cloud Infra 50",
-      "$194B valuation"
-    ]
-  },
-  {
     "dedupeKey": "job:9c8d516d-7d62-4c25-abe5-82e433dfcadd",
     "companyId": "company_7cce6156243b1cbd4d14bc2f2a0c8d49",
     "company": "Palo Alto Networks",
@@ -3017,6 +2971,38 @@
     ]
   },
   {
+    "dedupeKey": "job:8ff1937d-c859-466e-8fcf-239e33bdf356",
+    "companyId": "company_626697f0f66c3e98fc4f2d16874d9c9d",
+    "company": "Tempus Labs",
+    "companyDomain": "tempus.com",
+    "role": "(Staff) Senior Machine Learning Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/8ff1937d-c859-466e-8fcf-239e33bdf356?utm_source=github&utm_medium=referral&utm_campaign=github-ai-engineer-jobs&utm_content=job%3A8ff1937d-c859-466e-8fcf-239e33bdf356",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "Chicago, IL",
+      "Redwood City, CA",
+      "US",
+      "New York City, NY"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "ai_machine_learning",
+    "level": "staff",
+    "skills": [
+      "LLM",
+      "Airflow",
+      "observability",
+      "microservices",
+      "PyTorch"
+    ],
+    "posted": "2026-12-09T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp HealthTech 50",
+      "$7.9B valuation"
+    ]
+  },
+  {
     "dedupeKey": "job:f0fd7b7d-8480-4f93-9296-5b973b216cd5",
     "companyId": "company_7cce6156243b1cbd4d14bc2f2a0c8d49",
     "company": "Palo Alto Networks",
@@ -3193,6 +3179,42 @@
     "companyBadges": [
       "TrueUp Remote 200",
       "$500M valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:3214fa15-6097-43ed-b5fe-9984c7d6c2e3",
+    "companyId": "company_f7681a4176c5efc97ba5c6e90eacf91d",
+    "company": "Micron",
+    "companyDomain": "micron.com",
+    "role": "Senior Engineer, Advanced Modeling & AI Solutions",
+    "applyUrl": "https://www.landed.jobs/jobs/3214fa15-6097-43ed-b5fe-9984c7d6c2e3?utm_source=github&utm_medium=referral&utm_campaign=github-ai-engineer-jobs&utm_content=job%3A3214fa15-6097-43ed-b5fe-9984c7d6c2e3",
+    "location": "Boise, ID",
+    "locations": [
+      "Boise, ID"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "ai_machine_learning",
+    "level": "senior",
+    "skills": [
+      "LLM-powered modeling solutions",
+      "agentic AI systems",
+      "digital twin development",
+      "LLMs",
+      "RAG",
+      "agentic workflows",
+      "PyTorch",
+      "TensorFlow",
+      "AWS",
+      "GCP",
+      "Azure",
+      "MLOps practices"
+    ],
+    "posted": "2026-12-08T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Power 50",
+      "$930B valuation"
     ]
   },
   {
@@ -3597,38 +3619,6 @@
     "companyBadges": [
       "TrueUp Power 50",
       "$239B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:8ff1937d-c859-466e-8fcf-239e33bdf356",
-    "companyId": "company_626697f0f66c3e98fc4f2d16874d9c9d",
-    "company": "Tempus Labs",
-    "companyDomain": "tempus.com",
-    "role": "(Staff) Senior Machine Learning Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/8ff1937d-c859-466e-8fcf-239e33bdf356?utm_source=github&utm_medium=referral&utm_campaign=github-ai-engineer-jobs&utm_content=job%3A8ff1937d-c859-466e-8fcf-239e33bdf356",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "Chicago, IL",
-      "Redwood City, CA",
-      "US",
-      "New York City, NY"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "ai_machine_learning",
-    "level": "staff",
-    "skills": [
-      "LLM",
-      "Airflow",
-      "observability",
-      "microservices",
-      "PyTorch"
-    ],
-    "posted": "2026-12-07T00:00:00.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp HealthTech 50",
-      "$7.9B valuation"
     ]
   },
   {
@@ -4088,6 +4078,43 @@
     ]
   },
   {
+    "dedupeKey": "job:839fe4d5-853a-4016-8f46-d2cad67e8e53",
+    "companyId": "company_d0f12616c140b9ab5b1f640d7ad48d2c",
+    "company": "Capital One",
+    "companyDomain": "capitalone.com",
+    "role": "Machine Learning Engineer 5 - Finance Tech",
+    "applyUrl": "https://www.landed.jobs/jobs/839fe4d5-853a-4016-8f46-d2cad67e8e53?utm_source=github&utm_medium=referral&utm_campaign=github-ai-engineer-jobs&utm_content=job%3A839fe4d5-853a-4016-8f46-d2cad67e8e53",
+    "location": "New York City, NY +3",
+    "locations": [
+      "New York City, NY",
+      "McLean, VA",
+      "Cambridge, MA",
+      "Richmond, VA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "ai_machine_learning",
+    "level": "senior",
+    "skills": [
+      "Python",
+      "Java",
+      "Golang",
+      "PyTorch",
+      "Tensorflow",
+      "Spark",
+      "distributed systems",
+      "AWS",
+      "Azure",
+      "Kubernetes",
+      "CI/CD"
+    ],
+    "posted": "2026-12-18T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
+    ]
+  },
+  {
     "dedupeKey": "job:931503a4-e440-4e05-8772-eb74a127b59d",
     "companyId": "company_fadb933e10d3fc3dba65bdde4c675c1d",
     "company": "Cisco",
@@ -4154,6 +4181,94 @@
       "Infrastructure as Code",
       "CI/CD",
       "observability"
+    ],
+    "posted": "2026-12-18T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:fa0bb98e-1531-4ef4-83ee-0a7ea878557f",
+    "companyId": "company_d0f12616c140b9ab5b1f640d7ad48d2c",
+    "company": "Capital One",
+    "companyDomain": "capitalone.com",
+    "role": "Principal, Data Science - AI for Data and Assessment",
+    "applyUrl": "https://www.landed.jobs/jobs/fa0bb98e-1531-4ef4-83ee-0a7ea878557f?utm_source=github&utm_medium=referral&utm_campaign=github-ai-engineer-jobs&utm_content=job%3Afa0bb98e-1531-4ef4-83ee-0a7ea878557f",
+    "location": "McLean, VA +2",
+    "locations": [
+      "McLean, VA",
+      "New York City, NY",
+      "San Jose, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "ai_machine_learning",
+    "level": "principal",
+    "skills": [
+      "AWS",
+      "Python",
+      "SQL",
+      "Natural Language Processing"
+    ],
+    "posted": "2026-12-18T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:fc0ebad4-cd9b-4dbf-bda5-0f2f1731f588",
+    "companyId": "company_afeaace04b48c29218ee873b4fecc677",
+    "company": "Booz Allen Hamilton",
+    "companyDomain": "boozallen.com",
+    "role": "Computer Vision AI Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/fc0ebad4-cd9b-4dbf-bda5-0f2f1731f588?utm_source=github&utm_medium=referral&utm_campaign=github-ai-engineer-jobs&utm_content=job%3Afc0ebad4-cd9b-4dbf-bda5-0f2f1731f588",
+    "location": "McLean, VA +4",
+    "locations": [
+      "McLean, VA",
+      "Chantilly, VA",
+      "El Segundo, CA",
+      "Aurora, CO",
+      "Colorado Springs, CO"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "ai_machine_learning",
+    "level": "mid",
+    "skills": [
+      "Computer Vision"
+    ],
+    "posted": "2026-12-18T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:feb455e4-9ff1-4968-9edf-d0cf4dd74e01",
+    "companyId": "company_afeaace04b48c29218ee873b4fecc677",
+    "company": "Booz Allen Hamilton",
+    "companyDomain": "boozallen.com",
+    "role": "AI Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/feb455e4-9ff1-4968-9edf-d0cf4dd74e01?utm_source=github&utm_medium=referral&utm_campaign=github-ai-engineer-jobs&utm_content=job%3Afeb455e4-9ff1-4968-9edf-d0cf4dd74e01",
+    "location": "McLean, VA",
+    "locations": [
+      "McLean, VA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "ai_machine_learning",
+    "level": "senior",
+    "skills": [
+      "Python",
+      "AWS",
+      "Spark",
+      "Airflow",
+      "Databricks",
+      "PyTorch",
+      "TensorFlow",
+      "distributed systems"
     ],
     "posted": "2026-12-18T00:00:00.000Z",
     "companyTier": "B",
@@ -4326,42 +4441,6 @@
     ]
   },
   {
-    "dedupeKey": "job:2f6afdf2-3365-4ed0-9eff-4a7f983851db",
-    "companyId": "company_a4e07925a11111b3cb3498667168fd07",
-    "company": "Oyster®",
-    "companyDomain": "oysterhr.com",
-    "role": "Senior AI Solutions Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/2f6afdf2-3365-4ed0-9eff-4a7f983851db?utm_source=github&utm_medium=referral&utm_campaign=github-ai-engineer-jobs&utm_content=job%3A2f6afdf2-3365-4ed0-9eff-4a7f983851db",
-    "location": "🌐 Remote (Romania, Ireland, Portugal +5)",
-    "locations": [
-      "Romania",
-      "Ireland",
-      "Portugal",
-      "UK",
-      "Spain",
-      "Brazil",
-      "Poland",
-      "Canada"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "ai_machine_learning",
-    "level": "senior",
-    "skills": [
-      "LLMs",
-      "AI agents",
-      "Python",
-      "JavaScript",
-      "SQL"
-    ],
-    "posted": "2026-12-17T13:30:38.229Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$1.2B valuation",
-      "Series D"
-    ]
-  },
-  {
     "dedupeKey": "job:d8cf5dc1-43c0-431f-b1fa-57ad184c83bd",
     "companyId": "company_39debb273ba27fdf4e319324920b8aea",
     "company": "Zocdoc",
@@ -4383,6 +4462,41 @@
     "companyTier": "B",
     "companyBadges": [
       "$1.8B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:380eeba5-e0c5-4244-80b6-2c438126367c",
+    "companyId": "company_d0f12616c140b9ab5b1f640d7ad48d2c",
+    "company": "Capital One",
+    "companyDomain": "capitalone.com",
+    "role": "AI Engineer 4 (MLX, Agentic AI, Gen AI workflows)",
+    "applyUrl": "https://www.landed.jobs/jobs/380eeba5-e0c5-4244-80b6-2c438126367c?utm_source=github&utm_medium=referral&utm_campaign=github-ai-engineer-jobs&utm_content=job%3A380eeba5-e0c5-4244-80b6-2c438126367c",
+    "location": "New York City, NY +4",
+    "locations": [
+      "New York City, NY",
+      "San Francisco, CA",
+      "McLean, VA",
+      "Cambridge, MA",
+      "San Jose, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "ai_machine_learning",
+    "level": "mid",
+    "skills": [
+      "Python",
+      "Java",
+      "Go",
+      "Scala",
+      "AWS",
+      "Google Cloud",
+      "Azure",
+      "agentic workflows"
+    ],
+    "posted": "2026-12-17T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
     ]
   },
   {
@@ -4411,6 +4525,31 @@
     "companyTier": "B",
     "companyBadges": [
       "$11.7B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:8e415b2d-8792-4efd-9ce9-ca16870a7212",
+    "companyId": "company_0d97a44e579374045c03c74ab2a69a7a",
+    "company": "Global Payments",
+    "companyDomain": "globalpayments.com",
+    "role": "Director, AI Engineering & Enablement",
+    "applyUrl": "https://www.landed.jobs/jobs/8e415b2d-8792-4efd-9ce9-ca16870a7212?utm_source=github&utm_medium=referral&utm_campaign=github-ai-engineer-jobs&utm_content=job%3A8e415b2d-8792-4efd-9ce9-ca16870a7212",
+    "location": "Georgia +2",
+    "locations": [
+      "Georgia",
+      "Cincinnati, OH",
+      "Denver, CO"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "ai_machine_learning",
+    "level": "director",
+    "skills": [],
+    "posted": "2026-12-17T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$23B valuation",
       "Public"
     ]
   },
@@ -4493,6 +4632,33 @@
     "companyTier": "B",
     "companyBadges": [
       "$35.4B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:f81fd64d-8cd6-4d56-9cfa-bcfd316ede56",
+    "companyId": "company_5a2e35f6daef19ee3fb40dbd2d92d5f2",
+    "company": "CCC Intelligent Solutions",
+    "companyDomain": "cccis.com",
+    "role": "Tech Lead - Machine Learning",
+    "applyUrl": "https://www.landed.jobs/jobs/f81fd64d-8cd6-4d56-9cfa-bcfd316ede56?utm_source=github&utm_medium=referral&utm_campaign=github-ai-engineer-jobs&utm_content=job%3Af81fd64d-8cd6-4d56-9cfa-bcfd316ede56",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "Chicago, IL"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "ai_machine_learning",
+    "level": "senior",
+    "skills": [
+      "model deployment",
+      "AWS",
+      "Infrastructure as Code"
+    ],
+    "posted": "2026-12-17T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$3.6B valuation",
       "Public"
     ]
   },
@@ -4731,37 +4897,6 @@
     ]
   },
   {
-    "dedupeKey": "job:e910e91c-4e55-4bd1-96a9-9a33638b360c",
-    "companyId": "company_e96861c5e5152ede64618a0e277d9c81",
-    "company": "Charles Schwab",
-    "companyDomain": "schwab.com",
-    "role": "Machine Learning Ops Data Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/e910e91c-4e55-4bd1-96a9-9a33638b360c?utm_source=github&utm_medium=referral&utm_campaign=github-ai-engineer-jobs&utm_content=job%3Ae910e91c-4e55-4bd1-96a9-9a33638b360c",
-    "location": "Southlake, TX +2",
-    "locations": [
-      "Southlake, TX",
-      "Austin, TX",
-      "Phoenix, AZ"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "ai_machine_learning",
-    "level": "senior",
-    "skills": [
-      "Airflow",
-      "BigQuery",
-      "Google Cloud",
-      "Docker",
-      "CI/CD",
-      "observability"
-    ],
-    "posted": "2026-12-16T05:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
-  },
-  {
     "dedupeKey": "job:1b69fb7e-53ef-4f7b-983c-35e9ea901ec0",
     "companyId": "company_24c2b9e4b9000c3604d698b0098fe283",
     "company": "Unity Technologies",
@@ -4814,41 +4949,6 @@
     "companyTier": "B",
     "companyBadges": [
       "$25B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:b291a843-e570-4c64-b1e3-a6f070c1c2d2",
-    "companyId": "company_d7b824f4372bb3451701af40e8055d08",
-    "company": "Thomson Reuters",
-    "companyDomain": "thomsonreuters.com",
-    "role": "Lead Software Engineer AI (Staff Engineer)",
-    "applyUrl": "https://www.landed.jobs/jobs/b291a843-e570-4c64-b1e3-a6f070c1c2d2?utm_source=github&utm_medium=referral&utm_campaign=github-ai-engineer-jobs&utm_content=job%3Ab291a843-e570-4c64-b1e3-a6f070c1c2d2",
-    "location": "New York City, NY",
-    "locations": [
-      "New York City, NY"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "ai_machine_learning",
-    "level": "staff",
-    "skills": [
-      "Python",
-      "C#",
-      "PostgreSQL",
-      "AWS",
-      "TypeScript",
-      "JavaScript",
-      "React",
-      "Angular",
-      "CI/CD",
-      "LLM",
-      "vector databases",
-      "SQL"
-    ],
-    "posted": "2026-12-16T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
       "Public"
     ]
   },
@@ -5062,6 +5162,34 @@
     ]
   },
   {
+    "dedupeKey": "job:1a6d678e-696b-46a8-823f-aa036cd3a5e0",
+    "companyId": "company_fadb933e10d3fc3dba65bdde4c675c1d",
+    "company": "Cisco",
+    "companyDomain": "cisco.com",
+    "role": "Distinguished AI Engineer (Hybrid)",
+    "applyUrl": "https://www.landed.jobs/jobs/1a6d678e-696b-46a8-823f-aa036cd3a5e0?utm_source=github&utm_medium=referral&utm_campaign=github-ai-engineer-jobs&utm_content=job%3A1a6d678e-696b-46a8-823f-aa036cd3a5e0",
+    "location": "San Jose, CA +3",
+    "locations": [
+      "San Jose, CA",
+      "Austin, TX",
+      "New York City, NY",
+      "Seattle, WA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "ai_machine_learning",
+    "level": "senior",
+    "skills": [
+      "distributed training",
+      "Observability"
+    ],
+    "posted": "2026-12-15T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
+    ]
+  },
+  {
     "dedupeKey": "job:1faef124-e8cc-49dc-bc7b-a239c132aa90",
     "companyId": "company_5ab4686cb44bbd5a0d76c5536061a8c2",
     "company": "Red Hat",
@@ -5172,6 +5300,31 @@
     ]
   },
   {
+    "dedupeKey": "job:5b395bab-3378-454a-94b7-449c500b3521",
+    "companyId": "company_7349adb1e0982b0b117b6ca1bd096c75",
+    "company": "Trimble",
+    "companyDomain": "trimble.com",
+    "role": "AI Security Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/5b395bab-3378-454a-94b7-449c500b3521?utm_source=github&utm_medium=referral&utm_campaign=github-ai-engineer-jobs&utm_content=job%3A5b395bab-3378-454a-94b7-449c500b3521",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "ai_machine_learning",
+    "level": "senior",
+    "skills": [
+      "agentic systems"
+    ],
+    "posted": "2026-12-15T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$13.2B valuation",
+      "Public"
+    ]
+  },
+  {
     "dedupeKey": "job:732893ec-3633-4c06-88e5-c7c5d4831cf7",
     "companyId": "company_b8a47c7e48c41f0470223b18889960d0",
     "company": "Bms",
@@ -5234,36 +5387,6 @@
     "companyTier": "B",
     "companyBadges": [
       "$19.3B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:a7dfab50-322e-4c62-bd11-e6206d448079",
-    "companyId": "company_9a07434be71a9928b313a764639073c9",
-    "company": "Hewlett Packard Enterprise",
-    "companyDomain": "hpe.com",
-    "role": "Software Engineer GenAI",
-    "applyUrl": "https://www.landed.jobs/jobs/a7dfab50-322e-4c62-bd11-e6206d448079?utm_source=github&utm_medium=referral&utm_campaign=github-ai-engineer-jobs&utm_content=job%3Aa7dfab50-322e-4c62-bd11-e6206d448079",
-    "location": "Andover, MA",
-    "locations": [
-      "Andover, MA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "ai_machine_learning",
-    "level": "mid",
-    "skills": [
-      "RAG",
-      "vector databases",
-      "SQL",
-      "Spark",
-      "Kubernetes",
-      "Docker"
-    ],
-    "posted": "2026-12-15T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$74.2B valuation",
       "Public"
     ]
   },
@@ -5594,62 +5717,6 @@
     ]
   },
   {
-    "dedupeKey": "job:89ab6a8c-ee21-4c10-9ebd-02886f3e8b19",
-    "companyId": "company_1fb60306dfee429de8a4090c4d118342",
-    "company": "Expedia",
-    "companyDomain": "expediagroup.com",
-    "role": "Applied Scientist III - Customer Lifetime Value",
-    "applyUrl": "https://www.landed.jobs/jobs/89ab6a8c-ee21-4c10-9ebd-02886f3e8b19?utm_source=github&utm_medium=referral&utm_campaign=github-ai-engineer-jobs&utm_content=job%3A89ab6a8c-ee21-4c10-9ebd-02886f3e8b19",
-    "location": "Seattle, WA",
-    "locations": [
-      "Seattle, WA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "ai_machine_learning",
-    "level": "senior",
-    "skills": [
-      "LLMs"
-    ],
-    "posted": "2026-12-14T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$35.4B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:956108a1-6ad9-47ca-85b5-8485eb6419ca",
-    "companyId": "company_d91d895a1410bab62944c6f4336ac218",
-    "company": "Snap",
-    "companyDomain": "snap.com",
-    "role": "Staff Software Engineer, ML Infra Data, Level 6",
-    "applyUrl": "https://www.landed.jobs/jobs/956108a1-6ad9-47ca-85b5-8485eb6419ca?utm_source=github&utm_medium=referral&utm_campaign=github-ai-engineer-jobs&utm_content=job%3A956108a1-6ad9-47ca-85b5-8485eb6419ca",
-    "location": "Bellevue, WA +2",
-    "locations": [
-      "Bellevue, WA",
-      "Los Angeles, CA",
-      "Sunnyvale, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "ai_machine_learning",
-    "level": "staff",
-    "skills": [
-      "Python",
-      "Java",
-      "Scala",
-      "Spark",
-      "distributed systems"
-    ],
-    "posted": "2026-12-14T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$7.9B valuation",
-      "Public"
-    ]
-  },
-  {
     "dedupeKey": "job:9edd35ea-2b80-49c4-b0e1-19984f05950c",
     "companyId": "company_c0df3da73ab6a4f316b6352d5ded4778",
     "company": "HP",
@@ -5791,6 +5858,45 @@
     "posted": "2026-12-14T00:00:00.000Z",
     "companyTier": "B",
     "companyBadges": [
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:e92ee24d-84c1-4ffe-a60f-dbdda91a9667",
+    "companyId": "company_9a07434be71a9928b313a764639073c9",
+    "company": "Hewlett Packard Enterprise",
+    "companyDomain": "hpe.com",
+    "role": "Principal AI Research Scientist (HPE Labs)",
+    "applyUrl": "https://www.landed.jobs/jobs/e92ee24d-84c1-4ffe-a60f-dbdda91a9667?utm_source=github&utm_medium=referral&utm_campaign=github-ai-engineer-jobs&utm_content=job%3Ae92ee24d-84c1-4ffe-a60f-dbdda91a9667",
+    "location": "Milpitas, CA +3",
+    "locations": [
+      "Milpitas, CA",
+      "Westford, MA",
+      "Spring, TX",
+      "Andover, MA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "ai_machine_learning",
+    "level": "principal",
+    "skills": [
+      "Python",
+      "PyTorch",
+      "AI/ML packages",
+      "libraries",
+      "research tooling",
+      "research codebases",
+      "open-source libraries",
+      "HPC",
+      "distributed systems",
+      "software-engineering",
+      "algorithm implementation",
+      "version control"
+    ],
+    "posted": "2026-12-13T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$74.2B valuation",
       "Public"
     ]
   },
@@ -5998,37 +6104,6 @@
     ]
   },
   {
-    "dedupeKey": "job:09c81c3b-6b09-4c44-a8b0-aa9dc56c1733",
-    "companyId": "company_b8a47c7e48c41f0470223b18889960d0",
-    "company": "Bms",
-    "companyDomain": "bms.com",
-    "role": "Data Science Intern (MS/PhD)-Summer 2027",
-    "applyUrl": "https://www.landed.jobs/jobs/09c81c3b-6b09-4c44-a8b0-aa9dc56c1733?utm_source=github&utm_medium=referral&utm_campaign=github-ai-engineer-jobs&utm_content=job%3A09c81c3b-6b09-4c44-a8b0-aa9dc56c1733",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "ai_machine_learning",
-    "level": "intern",
-    "skills": [
-      "Python",
-      "LLM",
-      "prompt engineering",
-      "NLP",
-      "PyTorch",
-      "fine-tuning",
-      "GPU training",
-      "SQL"
-    ],
-    "posted": "2026-12-11T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
-  },
-  {
     "dedupeKey": "job:11443e50-eae6-4209-b9a5-9bc5a188da43",
     "companyId": "company_03866735a7929b513430a27473f5caa7",
     "company": "Fiserv",
@@ -6219,72 +6294,6 @@
     ]
   },
   {
-    "dedupeKey": "job:59d89f3e-2a4c-4d8e-bb62-62170c87871b",
-    "companyId": "company_afeaace04b48c29218ee873b4fecc677",
-    "company": "Booz Allen Hamilton",
-    "companyDomain": "boozallen.com",
-    "role": "AI Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/59d89f3e-2a4c-4d8e-bb62-62170c87871b?utm_source=github&utm_medium=referral&utm_campaign=github-ai-engineer-jobs&utm_content=job%3A59d89f3e-2a4c-4d8e-bb62-62170c87871b",
-    "location": "McLean, VA",
-    "locations": [
-      "McLean, VA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "ai_machine_learning",
-    "level": "senior",
-    "skills": [
-      "Python",
-      "AWS",
-      "Spark",
-      "Airflow",
-      "Databricks",
-      "PyTorch",
-      "TensorFlow",
-      "distributed systems"
-    ],
-    "posted": "2026-12-11T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:6cf7b54c-2e92-481e-a450-1caec73cf8d0",
-    "companyId": "company_fadb933e10d3fc3dba65bdde4c675c1d",
-    "company": "Cisco",
-    "companyDomain": "cisco.com",
-    "role": "Senior AI Researcher",
-    "applyUrl": "https://www.landed.jobs/jobs/6cf7b54c-2e92-481e-a450-1caec73cf8d0?utm_source=github&utm_medium=referral&utm_campaign=github-ai-engineer-jobs&utm_content=job%3A6cf7b54c-2e92-481e-a450-1caec73cf8d0",
-    "location": "San Francisco, CA",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "ai_machine_learning",
-    "level": "senior",
-    "skills": [
-      "Python",
-      "PyTorch",
-      "foundation models",
-      "LLMs",
-      "agentic AI",
-      "reinforcement learning",
-      "distributed training",
-      "vLLM",
-      "SGLang",
-      "Docker",
-      "Kubernetes",
-      "AWS"
-    ],
-    "posted": "2026-12-11T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
-  },
-  {
     "dedupeKey": "job:82596642-5768-4c5e-85c0-00c1bf81ba07",
     "companyId": "company_d0f12616c140b9ab5b1f640d7ad48d2c",
     "company": "Capital One",
@@ -6312,34 +6321,6 @@
       "Google Cloud",
       "Azure",
       "agentic workflows"
-    ],
-    "posted": "2026-12-11T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:b705ad9c-adbf-4cc6-b5a0-93573101ad51",
-    "companyId": "company_afeaace04b48c29218ee873b4fecc677",
-    "company": "Booz Allen Hamilton",
-    "companyDomain": "boozallen.com",
-    "role": "AI Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/b705ad9c-adbf-4cc6-b5a0-93573101ad51?utm_source=github&utm_medium=referral&utm_campaign=github-ai-engineer-jobs&utm_content=job%3Ab705ad9c-adbf-4cc6-b5a0-93573101ad51",
-    "location": "McLean, VA",
-    "locations": [
-      "McLean, VA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "ai_machine_learning",
-    "level": "mid",
-    "skills": [
-      "Python",
-      "AWS",
-      "Spark",
-      "PyTorch",
-      "TensorFlow"
     ],
     "posted": "2026-12-11T00:00:00.000Z",
     "companyTier": "B",
@@ -6568,31 +6549,6 @@
     ]
   },
   {
-    "dedupeKey": "job:4f2a1e0e-acc6-438d-adcd-cd3ec9b7086f",
-    "companyId": "company_e96861c5e5152ede64618a0e277d9c81",
-    "company": "Charles Schwab",
-    "companyDomain": "schwab.com",
-    "role": "AI Researcher, AI.x",
-    "applyUrl": "https://www.landed.jobs/jobs/4f2a1e0e-acc6-438d-adcd-cd3ec9b7086f?utm_source=github&utm_medium=referral&utm_campaign=github-ai-engineer-jobs&utm_content=job%3A4f2a1e0e-acc6-438d-adcd-cd3ec9b7086f",
-    "location": "San Francisco, CA",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "ai_machine_learning",
-    "level": "senior",
-    "skills": [
-      "Python",
-      "LLM"
-    ],
-    "posted": "2026-12-10T05:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
-  },
-  {
     "dedupeKey": "job:173d78ec-9c12-4618-a3f8-e555f8bcc17e",
     "companyId": "company_f7c7888938d9e6732218edf477b3cfe5",
     "company": "Entegris",
@@ -6651,41 +6607,6 @@
     ]
   },
   {
-    "dedupeKey": "job:3d238d18-cf29-4f45-be9d-7b7b43cbfdc6",
-    "companyId": "company_d0f12616c140b9ab5b1f640d7ad48d2c",
-    "company": "Capital One",
-    "companyDomain": "capitalone.com",
-    "role": "AI Engineer 5 (FM Hosting, LLM Inference)",
-    "applyUrl": "https://www.landed.jobs/jobs/3d238d18-cf29-4f45-be9d-7b7b43cbfdc6?utm_source=github&utm_medium=referral&utm_campaign=github-ai-engineer-jobs&utm_content=job%3A3d238d18-cf29-4f45-be9d-7b7b43cbfdc6",
-    "location": "San Jose, CA +4",
-    "locations": [
-      "San Jose, CA",
-      "San Francisco, CA",
-      "McLean, VA",
-      "Cambridge, MA",
-      "New York City, NY"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "ai_machine_learning",
-    "level": "senior",
-    "skills": [
-      "Python",
-      "Java",
-      "Go",
-      "Scala",
-      "AWS",
-      "Google Cloud",
-      "Azure",
-      "agentic workflows"
-    ],
-    "posted": "2026-12-10T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
-  },
-  {
     "dedupeKey": "job:7ce62fbf-16d8-409e-b8c4-e345facbc578",
     "companyId": "company_9d6395a969ed7982ab099af599ba6adf",
     "company": "Etsy",
@@ -6740,25 +6661,26 @@
     ]
   },
   {
-    "dedupeKey": "job:df63434c-74d3-49a5-b97c-886c5ef8d661",
-    "companyId": "company_d0f12616c140b9ab5b1f640d7ad48d2c",
-    "company": "Capital One",
-    "companyDomain": "capitalone.com",
-    "role": "AI Engineer 3",
-    "applyUrl": "https://www.landed.jobs/jobs/df63434c-74d3-49a5-b97c-886c5ef8d661?utm_source=github&utm_medium=referral&utm_campaign=github-ai-engineer-jobs&utm_content=job%3Adf63434c-74d3-49a5-b97c-886c5ef8d661",
-    "location": "San Jose, CA",
+    "dedupeKey": "job:bbc19d09-9670-4522-8330-44a916289d90",
+    "companyId": "company_d7b824f4372bb3451701af40e8055d08",
+    "company": "Thomson Reuters",
+    "companyDomain": "thomsonreuters.com",
+    "role": "Senior AI Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/bbc19d09-9670-4522-8330-44a916289d90?utm_source=github&utm_medium=referral&utm_campaign=github-ai-engineer-jobs&utm_content=job%3Abbc19d09-9670-4522-8330-44a916289d90",
+    "location": "McLean, VA",
     "locations": [
-      "San Jose, CA"
+      "McLean, VA"
     ],
     "remote": "",
     "region": "us",
     "family": "ai_machine_learning",
-    "level": "mid",
+    "level": "senior",
     "skills": [
-      "Python",
-      "Java",
-      "Go",
-      "Scala"
+      "agentic systems",
+      "LLM",
+      "Kubernetes",
+      "Docker",
+      "CI/CD"
     ],
     "posted": "2026-12-10T00:00:00.000Z",
     "companyTier": "B",
@@ -6937,40 +6859,6 @@
     "companyTier": "B",
     "companyBadges": [
       "$99.5B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:4bf8f3b9-2263-4692-9b9d-97d5de198021",
-    "companyId": "company_d0f12616c140b9ab5b1f640d7ad48d2c",
-    "company": "Capital One",
-    "companyDomain": "capitalone.com",
-    "role": "Machine Learning Engineer 5",
-    "applyUrl": "https://www.landed.jobs/jobs/4bf8f3b9-2263-4692-9b9d-97d5de198021?utm_source=github&utm_medium=referral&utm_campaign=github-ai-engineer-jobs&utm_content=job%3A4bf8f3b9-2263-4692-9b9d-97d5de198021",
-    "location": "San Jose, CA",
-    "locations": [
-      "San Jose, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "ai_machine_learning",
-    "level": "senior",
-    "skills": [
-      "Python",
-      "Java",
-      "Golang",
-      "PyTorch",
-      "Tensorflow",
-      "Spark",
-      "distributed systems",
-      "AWS",
-      "Azure",
-      "Kubernetes",
-      "CI/CD"
-    ],
-    "posted": "2026-12-09T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
       "Public"
     ]
   },
@@ -7281,9 +7169,11 @@
     "companyDomain": "fivetran.com",
     "role": "AI Technical Engineer",
     "applyUrl": "https://www.landed.jobs/jobs/35bede8a-4c87-4aed-94cb-f7d752714e23?utm_source=github&utm_medium=referral&utm_campaign=github-ai-engineer-jobs&utm_content=job%3A35bede8a-4c87-4aed-94cb-f7d752714e23",
-    "location": "Oakland, CA",
+    "location": "Denver, CO +2",
     "locations": [
-      "Oakland, CA"
+      "Denver, CO",
+      "Oakland, CA",
+      "Austin, TX"
     ],
     "remote": "hybrid",
     "region": "us",
@@ -7413,24 +7303,29 @@
     ]
   },
   {
-    "dedupeKey": "job:e77c06eb-bbc7-49b0-a878-c574bb3de991",
-    "companyId": "company_e96861c5e5152ede64618a0e277d9c81",
-    "company": "Charles Schwab",
-    "companyDomain": "schwab.com",
-    "role": "Senior AI Engineer, AI.x",
-    "applyUrl": "https://www.landed.jobs/jobs/e77c06eb-bbc7-49b0-a878-c574bb3de991?utm_source=github&utm_medium=referral&utm_campaign=github-ai-engineer-jobs&utm_content=job%3Ae77c06eb-bbc7-49b0-a878-c574bb3de991",
-    "location": "San Francisco, CA",
+    "dedupeKey": "job:5d820b2d-4b1a-4b66-8c5f-49cff3d5b923",
+    "companyId": "company_d8aebc0a9913f5e085ee3299265b315c",
+    "company": "Adobe",
+    "companyDomain": "adobe.com",
+    "role": "2027 University Graduate - Research Scientist/Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/5d820b2d-4b1a-4b66-8c5f-49cff3d5b923?utm_source=github&utm_medium=referral&utm_campaign=github-ai-engineer-jobs&utm_content=job%3A5d820b2d-4b1a-4b66-8c5f-49cff3d5b923",
+    "location": "Seattle, WA",
     "locations": [
-      "San Francisco, CA"
+      "Seattle, WA"
     ],
     "remote": "",
     "region": "us",
     "family": "ai_machine_learning",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-12-08T05:00:00.000Z",
+    "level": "entry",
+    "skills": [
+      "computer vision",
+      "natural language processing",
+      "TensorFlow"
+    ],
+    "posted": "2026-12-08T00:00:00.000Z",
     "companyTier": "B",
     "companyBadges": [
+      "$99.5B valuation",
       "Public"
     ]
   },
@@ -7755,36 +7650,6 @@
     ]
   },
   {
-    "dedupeKey": "job:17a37a99-0342-464c-908c-28f6657005b5",
-    "companyId": "company_4353e4e611be5be0f7e354d9b1248871",
-    "company": "CarGurus",
-    "companyDomain": "cargurus.com",
-    "role": "Senior Software Engineer, AI Developer Experience",
-    "applyUrl": "https://www.landed.jobs/jobs/17a37a99-0342-464c-908c-28f6657005b5?utm_source=github&utm_medium=referral&utm_campaign=github-ai-engineer-jobs&utm_content=job%3A17a37a99-0342-464c-908c-28f6657005b5",
-    "location": "Boston, MA",
-    "locations": [
-      "Boston, MA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "ai_machine_learning",
-    "level": "senior",
-    "skills": [
-      "AWS",
-      "LLM",
-      "Python",
-      "JavaScript",
-      "Java",
-      "Terraform"
-    ],
-    "posted": "2026-12-07T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$3.3B valuation",
-      "Public"
-    ]
-  },
-  {
     "dedupeKey": "job:50561e69-8a99-4725-8157-62aed4e50da7",
     "companyId": "company_0d97a44e579374045c03c74ab2a69a7a",
     "company": "Global Payments",
@@ -7812,33 +7677,6 @@
     "companyTier": "B",
     "companyBadges": [
       "$23B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:5d820b2d-4b1a-4b66-8c5f-49cff3d5b923",
-    "companyId": "company_d8aebc0a9913f5e085ee3299265b315c",
-    "company": "Adobe",
-    "companyDomain": "adobe.com",
-    "role": "2027 University Graduate - Research Scientist/Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/5d820b2d-4b1a-4b66-8c5f-49cff3d5b923?utm_source=github&utm_medium=referral&utm_campaign=github-ai-engineer-jobs&utm_content=job%3A5d820b2d-4b1a-4b66-8c5f-49cff3d5b923",
-    "location": "Seattle, WA",
-    "locations": [
-      "Seattle, WA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "ai_machine_learning",
-    "level": "entry",
-    "skills": [
-      "computer vision",
-      "natural language processing",
-      "TensorFlow"
-    ],
-    "posted": "2026-12-07T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$99.5B valuation",
       "Public"
     ]
   },
@@ -8138,57 +7976,6 @@
     ]
   },
   {
-    "dedupeKey": "job:322bab08-387b-4b6b-8714-af28f9d25923",
-    "companyId": "company_0fa1df6c14b8d03e56708aa1751f26de",
-    "company": "WHOOP",
-    "companyDomain": "whoop.com",
-    "role": "Senior Signal Processing Engineer (Applied Algorithms)",
-    "applyUrl": "https://www.landed.jobs/jobs/322bab08-387b-4b6b-8714-af28f9d25923?utm_source=github&utm_medium=referral&utm_campaign=github-ai-engineer-jobs&utm_content=job%3A322bab08-387b-4b6b-8714-af28f9d25923",
-    "location": "Boston, MA",
-    "locations": [
-      "Boston, MA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "ai_machine_learning",
-    "level": "senior",
-    "skills": [
-      "Python",
-      "C++",
-      "PyTorch",
-      "TensorFlow"
-    ],
-    "posted": "2026-12-04T21:49:22.984Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$10.1B valuation",
-      "Series F"
-    ]
-  },
-  {
-    "dedupeKey": "job:63397dcc-23ef-47ca-a136-c2255fa57764",
-    "companyId": "company_5e71c745e9b173cdc74762fae31f70b1",
-    "company": "Akamai Technologies",
-    "companyDomain": "akamai.com",
-    "role": "Director, Marketing Data Science & AI",
-    "applyUrl": "https://www.landed.jobs/jobs/63397dcc-23ef-47ca-a136-c2255fa57764?utm_source=github&utm_medium=referral&utm_campaign=github-ai-engineer-jobs&utm_content=job%3A63397dcc-23ef-47ca-a136-c2255fa57764",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "ai_machine_learning",
-    "level": "director",
-    "skills": [],
-    "posted": "2026-12-04T20:49:34.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$15.1B valuation",
-      "Public"
-    ]
-  },
-  {
     "dedupeKey": "job:86411afe-1572-4cb7-9dc0-fee528aa83b2",
     "companyId": "company_b91fa61d92ef692fdef4bcf64c9099b3",
     "company": "Allianz",
@@ -8311,75 +8098,254 @@
     ]
   },
   {
-    "dedupeKey": "job:09c689e1-d228-48ae-91f0-d330122426d5",
-    "companyId": "company_8f430a565079cbbf9144576d2c89aa29",
-    "company": "Clio",
-    "companyDomain": "clio.com",
-    "role": "Senior Director, Applied Research",
-    "applyUrl": "https://www.landed.jobs/jobs/09c689e1-d228-48ae-91f0-d330122426d5?utm_source=github&utm_medium=referral&utm_campaign=github-ai-engineer-jobs&utm_content=job%3A09c689e1-d228-48ae-91f0-d330122426d5",
-    "location": "Vancouver, Canada +5",
+    "dedupeKey": "job:eb31e490-1f07-42da-a96a-43f5248b2a22",
+    "companyId": "company_c794a87d5321887ba519e9967e83cb43",
+    "company": "Motional",
+    "companyDomain": "motional.com",
+    "role": "2027 Research Engineering Intern – PhD – Infrastructure (ML Evaluation)",
+    "applyUrl": "https://www.landed.jobs/jobs/eb31e490-1f07-42da-a96a-43f5248b2a22?utm_source=github&utm_medium=referral&utm_campaign=github-ai-engineer-jobs&utm_content=job%3Aeb31e490-1f07-42da-a96a-43f5248b2a22",
+    "location": "Boston, MA · Pittsburgh, PA",
     "locations": [
-      "Vancouver, Canada",
-      "New York City, NY",
-      "Canada",
-      "US",
-      "Toronto, Canada",
-      "Calgary, Canada"
+      "Boston, MA",
+      "Pittsburgh, PA"
     ],
     "remote": "hybrid",
     "region": "us",
     "family": "ai_machine_learning",
-    "level": "director",
+    "level": "intern",
     "skills": [
-      "large language models",
-      "fine-tuning"
+      "model evaluation",
+      "Python",
+      "SQL",
+      "AWS",
+      "Kubernetes",
+      "Docker",
+      "PyTorch",
+      "TensorFlow",
+      "C++"
     ],
-    "posted": "2026-12-04T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$5B valuation",
-      "Series G"
-    ]
+    "posted": "2026-12-21T22:36:31.000Z",
+    "companyTier": "U",
+    "companyBadges": []
   },
   {
-    "dedupeKey": "job:0a44d4f0-deb3-4340-be57-55a3a75d8554",
-    "companyId": "company_e592825334f1fc744961095633b34508",
-    "company": "Bloom Energy",
-    "companyDomain": "bloomenergy.com",
-    "role": "MLOps Software Engineering Intern (MS/PhD)",
-    "applyUrl": "https://www.landed.jobs/jobs/0a44d4f0-deb3-4340-be57-55a3a75d8554?utm_source=github&utm_medium=referral&utm_campaign=github-ai-engineer-jobs&utm_content=job%3A0a44d4f0-deb3-4340-be57-55a3a75d8554",
-    "location": "San Jose, CA",
+    "dedupeKey": "job:888cce8f-051e-4ff9-8694-376241323f21",
+    "companyId": "company_b7a0132346684603ac3ff2a46e2e6a7f",
+    "company": "Preference Model",
+    "companyDomain": "preferencemodel.com",
+    "role": "Member of Technical Staff - Research Engineer, Evals",
+    "applyUrl": "https://www.landed.jobs/jobs/888cce8f-051e-4ff9-8694-376241323f21?utm_source=github&utm_medium=referral&utm_campaign=github-ai-engineer-jobs&utm_content=job%3A888cce8f-051e-4ff9-8694-376241323f21",
+    "location": "San Francisco, CA",
     "locations": [
-      "San Jose, CA"
+      "San Francisco, CA"
     ],
     "remote": "",
     "region": "us",
     "family": "ai_machine_learning",
-    "level": "intern",
+    "level": "senior",
     "skills": [
-      "Docker",
-      "REST APIs",
-      "CI/CD",
-      "Airflow",
-      "AWS",
-      "Kubernetes",
-      "Terraform",
+      "LLM",
       "vLLM"
     ],
-    "posted": "2026-12-04T00:00:00.000Z",
-    "companyTier": "B",
+    "posted": "2026-12-21T21:23:45.261Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:eabc5c12-882c-47bd-b2fa-5f08bd7a35af",
+    "companyId": "company_6bba785ca505e34dee5c9f536f06a929",
+    "company": "Runlayer",
+    "companyDomain": "runlayer.com",
+    "role": "Applied AI Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/eabc5c12-882c-47bd-b2fa-5f08bd7a35af?utm_source=github&utm_medium=referral&utm_campaign=github-ai-engineer-jobs&utm_content=job%3Aeabc5c12-882c-47bd-b2fa-5f08bd7a35af",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "New York City, NY",
+      "San Francisco, CA"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "ai_machine_learning",
+    "level": "senior",
+    "skills": [
+      "go",
+      "Python",
+      "TypeScript",
+      "LLMs",
+      "marketing automation"
+    ],
+    "posted": "2026-12-21T19:54:48.375Z",
+    "companyTier": "C",
     "companyBadges": [
-      "$60.6B valuation",
-      "Public"
+      "Seed"
     ]
   },
   {
-    "dedupeKey": "job:2d48c102-6f33-4669-9f06-4fd9e82ea97c",
-    "companyId": "company_bbeb229124c4dbc32b5581f9d4fcff3e",
-    "company": "Guidewire",
-    "companyDomain": "guidewire.com",
-    "role": "AI Business Architect -Global Performance Solutions",
-    "applyUrl": "https://www.landed.jobs/jobs/2d48c102-6f33-4669-9f06-4fd9e82ea97c?utm_source=github&utm_medium=referral&utm_campaign=github-ai-engineer-jobs&utm_content=job%3A2d48c102-6f33-4669-9f06-4fd9e82ea97c",
+    "dedupeKey": "job:c93ca215-2bf9-4457-a2cc-d9df22c88c8b",
+    "companyId": "company_62987b0e9c7da12a342fc4b214fbdc71",
+    "company": "Darling Ingredients",
+    "companyDomain": "darlingii.com",
+    "role": "Head of AI Engineering",
+    "applyUrl": "https://www.landed.jobs/jobs/c93ca215-2bf9-4457-a2cc-d9df22c88c8b?utm_source=github&utm_medium=referral&utm_campaign=github-ai-engineer-jobs&utm_content=job%3Ac93ca215-2bf9-4457-a2cc-d9df22c88c8b",
+    "location": "Dallas, TX",
+    "locations": [
+      "Dallas, TX"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "ai_machine_learning",
+    "level": "director",
+    "skills": [
+      "observability",
+      "BigQuery",
+      "Google Cloud",
+      "Spark",
+      "dbt"
+    ],
+    "posted": "2026-12-21T18:33:57.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:f182bef2-07d2-4279-b82d-eb6ab019dec6",
+    "companyId": "company_c794a87d5321887ba519e9967e83cb43",
+    "company": "Motional",
+    "companyDomain": "motional.com",
+    "role": "2027 Research Engineering Intern – PhD – Infrastructure (Data Mining)",
+    "applyUrl": "https://www.landed.jobs/jobs/f182bef2-07d2-4279-b82d-eb6ab019dec6?utm_source=github&utm_medium=referral&utm_campaign=github-ai-engineer-jobs&utm_content=job%3Af182bef2-07d2-4279-b82d-eb6ab019dec6",
+    "location": "Boston, MA · Pittsburgh, PA",
+    "locations": [
+      "Boston, MA",
+      "Pittsburgh, PA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "ai_machine_learning",
+    "level": "intern",
+    "skills": [
+      "Python",
+      "embeddings",
+      "Spark"
+    ],
+    "posted": "2026-12-21T17:40:28.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:3f4a6422-43ae-493c-8925-e75ffdd67353",
+    "companyId": "company_ebfbbb6d8be5da4cf72184033e1646bd",
+    "company": "Huntington National Bank",
+    "companyDomain": "huntington.com",
+    "role": "Senior Data Scientist, AI/ML",
+    "applyUrl": "https://www.landed.jobs/jobs/3f4a6422-43ae-493c-8925-e75ffdd67353?utm_source=github&utm_medium=referral&utm_campaign=github-ai-engineer-jobs&utm_content=job%3A3f4a6422-43ae-493c-8925-e75ffdd67353",
+    "location": "Columbus, OH",
+    "locations": [
+      "Columbus, OH"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "ai_machine_learning",
+    "level": "senior",
+    "skills": [
+      "large language models",
+      "AWS",
+      "Python",
+      "SQL",
+      "TensorFlow"
+    ],
+    "posted": "2026-12-21T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:354c6247-e4ad-48a0-839c-9de980a06374",
+    "companyId": "company_d54d5ea7502c84c1031da5291241276f",
+    "company": "Harvard University",
+    "companyDomain": "harvard.edu",
+    "role": "Scientific AI Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/354c6247-e4ad-48a0-839c-9de980a06374?utm_source=github&utm_medium=referral&utm_campaign=github-ai-engineer-jobs&utm_content=job%3A354c6247-e4ad-48a0-839c-9de980a06374",
+    "location": "Boston, MA",
+    "locations": [
+      "Boston, MA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "ai_machine_learning",
+    "level": "senior",
+    "skills": [
+      "Python",
+      "SQL",
+      "LLM",
+      "retrieval-augmented generation",
+      "agent orchestration"
+    ],
+    "posted": "2026-12-20T21:26:00.561Z",
+    "companyTier": "C",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:2813470c-5a5f-4acb-aff3-122a04c40bf6",
+    "companyId": "company_335ee9c382ade6387d387b386d64ddb3",
+    "company": "Vi",
+    "companyDomain": "vi.co",
+    "role": "Senior Applied AI Engineer - Operate",
+    "applyUrl": "https://www.landed.jobs/jobs/2813470c-5a5f-4acb-aff3-122a04c40bf6?utm_source=github&utm_medium=referral&utm_campaign=github-ai-engineer-jobs&utm_content=job%3A2813470c-5a5f-4acb-aff3-122a04c40bf6",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "Remote (EST/PST/CT)"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "ai_machine_learning",
+    "level": "senior",
+    "skills": [
+      "AI agents",
+      "LLMs",
+      "go",
+      "Python",
+      "TypeScript",
+      "Node",
+      "AWS",
+      "containers",
+      "CI/CD"
+    ],
+    "posted": "2026-12-20T19:02:53.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:f6357c30-987e-452a-a7a2-fe13ebb5e45a",
+    "companyId": "company_00faf793625c8e589158d62f4317ad37",
+    "company": "Ortet",
+    "companyDomain": "ortet.ai",
+    "role": "Member of Frontier Research, Post-training Systems",
+    "applyUrl": "https://www.landed.jobs/jobs/f6357c30-987e-452a-a7a2-fe13ebb5e45a?utm_source=github&utm_medium=referral&utm_campaign=github-ai-engineer-jobs&utm_content=job%3Af6357c30-987e-452a-a7a2-fe13ebb5e45a",
+    "location": "New York City, NY",
+    "locations": [
+      "New York City, NY"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "ai_machine_learning",
+    "level": "",
+    "skills": [
+      "distributed systems",
+      "large language models",
+      "observability",
+      "distributed training",
+      "PyTorch"
+    ],
+    "posted": "2026-12-20T01:01:38.610Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:e0d1ca2b-4145-4d02-b19a-1dad2c0b4470",
+    "companyId": "company_8e75ae07a80ce635c909ff02d4711896",
+    "company": "Neural Earth",
+    "companyDomain": "neural-earth.io",
+    "role": "AI/ML Engineer II",
+    "applyUrl": "https://www.landed.jobs/jobs/e0d1ca2b-4145-4d02-b19a-1dad2c0b4470?utm_source=github&utm_medium=referral&utm_campaign=github-ai-engineer-jobs&utm_content=job%3Ae0d1ca2b-4145-4d02-b19a-1dad2c0b4470",
     "location": "🌐 Remote (US)",
     "locations": [
       "US"
@@ -8387,49 +8353,46 @@
     "remote": "remote",
     "region": "remote",
     "family": "ai_machine_learning",
-    "level": "",
+    "level": "mid",
     "skills": [
+      "distributed systems",
       "LLM",
-      "RAG",
-      "prompt engineering",
-      "AI agents"
+      "prompting",
+      "computer vision",
+      "fine-tuning"
     ],
-    "posted": "2026-12-04T00:00:00.000Z",
-    "companyTier": "B",
+    "posted": "2026-12-19T14:02:00.309Z",
+    "companyTier": "C",
     "companyBadges": [
-      "$12.7B valuation",
-      "Public"
+      "Seed"
     ]
   },
   {
-    "dedupeKey": "job:2fa91fc4-1abf-414b-9088-aa4a3e10c0d3",
-    "companyId": "company_55d999faba68b706a65ddf96195559d4",
-    "company": "Dataminr",
-    "companyDomain": "dataminr.com",
-    "role": "Senior Research Scientist",
-    "applyUrl": "https://www.landed.jobs/jobs/2fa91fc4-1abf-414b-9088-aa4a3e10c0d3?utm_source=github&utm_medium=referral&utm_campaign=github-ai-engineer-jobs&utm_content=job%3A2fa91fc4-1abf-414b-9088-aa4a3e10c0d3",
-    "location": "New York City, NY +3",
+    "dedupeKey": "job:a6b2dd90-18e3-4f64-9a44-5e2b99446792",
+    "companyId": "company_30f2fcbc3dff627d1c4307a9f3c83bf6",
+    "company": "GRAIL",
+    "companyDomain": "grail.com",
+    "role": "Staff Machine Learning Infrastructure Engineer | Research Platform Engineering #5062",
+    "applyUrl": "https://www.landed.jobs/jobs/a6b2dd90-18e3-4f64-9a44-5e2b99446792?utm_source=github&utm_medium=referral&utm_campaign=github-ai-engineer-jobs&utm_content=job%3Aa6b2dd90-18e3-4f64-9a44-5e2b99446792",
+    "location": "Sunnyvale, CA",
     "locations": [
-      "New York City, NY",
-      "UK",
-      "London, UK",
-      "Arlington, VA"
+      "Sunnyvale, CA"
     ],
     "remote": "hybrid",
     "region": "us",
     "family": "ai_machine_learning",
-    "level": "senior",
+    "level": "staff",
     "skills": [
-      "large language models",
-      "generative AI",
-      "Python",
-      "PyTorch"
+      "PyTorch",
+      "TensorFlow",
+      "Spark",
+      "LLM",
+      "CI/CD"
     ],
-    "posted": "2026-12-04T00:00:00.000Z",
-    "companyTier": "B",
+    "posted": "2026-12-19T04:15:38.528Z",
+    "companyTier": "C",
     "companyBadges": [
-      "$4.1B valuation",
-      "Series F"
+      "Public"
     ]
   },
   {
@@ -8585,58 +8548,24 @@
     "companyBadges": []
   },
   {
-    "dedupeKey": "job:fd6bdf8d-43fb-4dd7-a34a-9ae4c31af0fb",
-    "companyId": "company_c18fdfc33e09db2bc0d99f7ed0ad75c7",
-    "company": "Photon",
-    "companyDomain": "photon.com",
-    "role": "Senior Data Scientist / ML Engineer (Gen AI)_Boston",
-    "applyUrl": "https://www.landed.jobs/jobs/fd6bdf8d-43fb-4dd7-a34a-9ae4c31af0fb?utm_source=github&utm_medium=referral&utm_campaign=github-ai-engineer-jobs&utm_content=job%3Afd6bdf8d-43fb-4dd7-a34a-9ae4c31af0fb",
+    "dedupeKey": "job:5a421b41-4cc4-4d34-ac04-c758cf0b1200",
+    "companyId": "company_ca540b7ff73e2a828d7e55151e7400a0",
+    "company": "Praxis Engineering",
+    "companyDomain": "praxiseng.com",
+    "role": "AI Engineer Associate",
+    "applyUrl": "https://www.landed.jobs/jobs/5a421b41-4cc4-4d34-ac04-c758cf0b1200?utm_source=github&utm_medium=referral&utm_campaign=github-ai-engineer-jobs&utm_content=job%3A5a421b41-4cc4-4d34-ac04-c758cf0b1200",
     "location": "US",
     "locations": [
       "US"
     ],
-    "remote": "",
+    "remote": "hybrid",
     "region": "us",
     "family": "ai_machine_learning",
-    "level": "senior",
+    "level": "entry",
     "skills": [
-      "Python",
-      "LLM",
-      "RAG",
-      "fine-tuning",
-      "prompt engineering",
-      "LLM evaluation",
-      "PyTorch",
-      "TensorFlow",
-      "vector databases"
+      "Python"
     ],
     "posted": "2026-12-19T00:00:00.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:2fce45d4-eb55-4029-a5d6-44da45745a43",
-    "companyId": "company_40a1fb3088d3b862904294363ea31d72",
-    "company": "Pytho AI",
-    "companyDomain": "pytho.ai",
-    "role": "AI Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/2fce45d4-eb55-4029-a5d6-44da45745a43?utm_source=github&utm_medium=referral&utm_campaign=github-ai-engineer-jobs&utm_content=job%3A2fce45d4-eb55-4029-a5d6-44da45745a43",
-    "location": "San Mateo, CA",
-    "locations": [
-      "San Mateo, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "ai_machine_learning",
-    "level": "",
-    "skills": [
-      "LLMs",
-      "PyTorch",
-      "TensorFlow",
-      "fine-tuning",
-      "containerization"
-    ],
-    "posted": "2026-12-18T23:06:57.557Z",
     "companyTier": "U",
     "companyBadges": []
   }
